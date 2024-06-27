@@ -16,7 +16,7 @@
                     "predicates": {
                       "minecraft:enchantments": [
                         {
-                          "enchantment": "minecraft:silk_touch",
+                          "enchantments": "minecraft:silk_touch",
                           "levels": {
                             "min": 1
                           }
@@ -26,7 +26,7 @@
                   }
                 }
               ],
-              "name": "randomdecorativethings:mangrove_bookshelf"
+              "name": "randomdecorativethings:dark_oak_bookshelf"
             },
             {
               "type": "minecraft:item",
@@ -48,5 +48,5 @@
       "rolls": 1.0
     }
   ],
-  "random_sequence": "randomdecorativethings:blocks/mangrove_bookshelf"
+  "random_sequence": "randomdecorativethings:blocks/dark_oak_bookshelf"
 }

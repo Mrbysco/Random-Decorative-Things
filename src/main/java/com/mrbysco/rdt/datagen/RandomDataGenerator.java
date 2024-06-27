@@ -69,8 +69,8 @@ public class RandomDataGenerator {
 
 		private static class RandomBlocks extends BlockLootSubProvider {
 
-			protected RandomBlocks() {
-				super(Set.of(), FeatureFlags.REGISTRY.allFlags());
+			protected RandomBlocks(HolderLookup.Provider provider) {
+				super(Set.of(), FeatureFlags.REGISTRY.allFlags(), provider);
 			}
 
 			@Override
