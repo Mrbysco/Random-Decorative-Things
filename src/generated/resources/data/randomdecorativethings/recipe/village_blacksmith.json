@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "P": {
+      "item": "minecraft:oak_planks"
+    },
+    "S": {
+      "item": "minecraft:stone"
+    }
+  },
+  "pattern": [
+    "SSS",
+    "SSP",
+    "SSS"
+  ],
+  "result": {
+    "count": 1,
+    "id": "randomdecorativethings:village_blacksmith"
+  }
+}
