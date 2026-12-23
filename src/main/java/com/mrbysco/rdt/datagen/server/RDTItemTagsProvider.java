@@ -1,11 +1,9 @@
 package com.mrbysco.rdt.datagen.server;
 
-import com.mrbysco.rdt.Reference;
 import com.mrbysco.rdt.init.RandomRegistry;
 import net.minecraft.core.HolderLookup.Provider;
 import net.minecraft.data.PackOutput;
 import net.neoforged.neoforge.common.Tags;
-import net.neoforged.neoforge.common.Tags.Items;
 import net.neoforged.neoforge.common.data.ItemTagsProvider;
 
 import java.util.concurrent.CompletableFuture;
@@ -13,7 +11,7 @@ import java.util.concurrent.CompletableFuture;
 public class RDTItemTagsProvider extends ItemTagsProvider {
 
 	public RDTItemTagsProvider(PackOutput output, CompletableFuture<Provider> lookupProvider) {
-		super(output, lookupProvider, Reference.MOD_ID);
+		super(output, lookupProvider);
 	}
 
 	@Override

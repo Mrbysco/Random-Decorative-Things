@@ -1,6 +1,5 @@
 package com.mrbysco.rdt.datagen.server;
 
-import com.mrbysco.rdt.Reference;
 import com.mrbysco.rdt.init.RandomRegistry;
 import net.minecraft.core.HolderLookup;
 import net.minecraft.core.HolderLookup.Provider;
@@ -13,7 +12,7 @@ import java.util.concurrent.CompletableFuture;
 public class RDTBlockTagsProvider extends BlockTagsProvider {
 
 	public RDTBlockTagsProvider(PackOutput output, CompletableFuture<HolderLookup.Provider> lookupProvider) {
-		super(output, lookupProvider, Reference.MOD_ID);
+		super(output, lookupProvider);
 	}
 
 	@Override

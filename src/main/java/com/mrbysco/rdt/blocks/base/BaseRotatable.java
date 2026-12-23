@@ -55,7 +55,7 @@ public class BaseRotatable extends Block implements SimpleWaterloggedBlock {
 	//Fluid stuff
 	@Override
 	public FluidState getFluidState(BlockState state) {
-		return state.getValue(WATERLOGGED) ? Fluids.WATER.getSource(false) : super.getFluidState(state);
+		return state.getValue(WATERLOGGED) ? Fluids.WATER.getSource() : super.getFluidState(state);
 	}
 
 	@Override
@@ -64,7 +64,7 @@ public class BaseRotatable extends Block implements SimpleWaterloggedBlock {
 	}
 
 	@Override
-	public boolean canPlaceLiquid(@Nullable LivingEntity user, BlockGetter level, BlockPos pos, BlockState state, Fluid type) {
-		return SimpleWaterloggedBlock.super.canPlaceLiquid(user, level, pos, state, type);
+	public boolean canPlaceLiquid(@org.jspecify.annotations.Nullable LivingEntity user, BlockGetter level, BlockPos pos, BlockState state, FluidState fluidState) {
+		return SimpleWaterloggedBlock.super.canPlaceLiquid(user, level, pos, state, fluidState);
 	}
 }

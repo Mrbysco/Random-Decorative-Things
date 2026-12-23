@@ -1,6 +1,5 @@
 package com.mrbysco.rdt.datagen.client;
 
-import com.mrbysco.rdt.Reference;
 import com.mrbysco.rdt.blocks.BarrelBlock;
 import com.mrbysco.rdt.blocks.CrateBlock;
 import com.mrbysco.rdt.init.RandomRegistry;
@@ -24,7 +23,7 @@ import net.neoforged.neoforge.registries.DeferredBlock;
 public class RDTModelProvider extends ModelProvider {
 
 	public RDTModelProvider(PackOutput packOutput) {
-		super(packOutput, Reference.MOD_ID);
+		super(packOutput);
 	}
 
 	@Override
@@ -124,7 +123,7 @@ public class RDTModelProvider extends ModelProvider {
 
 	protected void buildRotatable(BlockModelGenerators blockModels, DeferredBlock<? extends Block> deferredBlock) {
 		Identifier modelId = ModelLocationUtils.getModelLocation(deferredBlock.get());
-		if (deferredBlock.is(RandomRegistry.VILLAGE_BUTCHER.getKey())) {
+		if (deferredBlock.is(RandomRegistry.VILLAGE_BUTCHER.key())) {
 			MultiVariant variant = BlockModelGenerators.plainVariant(
 					modelId
 			);

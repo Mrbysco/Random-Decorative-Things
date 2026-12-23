@@ -1,13 +1,12 @@
 package com.mrbysco.rdt.datagen.client;
 
-import com.mrbysco.rdt.Reference;
 import com.mrbysco.rdt.init.RandomRegistry;
 import net.minecraft.data.PackOutput;
 import net.neoforged.neoforge.common.data.LanguageProvider;
 
 public class RDTLanguageProvider extends LanguageProvider {
 	public RDTLanguageProvider(PackOutput packOutput) {
-		super(packOutput, Reference.MOD_ID, "en_us");
+		super(packOutput, "en_us");
 	}
 
 	@Override

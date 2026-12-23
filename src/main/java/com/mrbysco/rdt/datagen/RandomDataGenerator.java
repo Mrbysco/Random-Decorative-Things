@@ -22,11 +22,10 @@ public class RandomDataGenerator {
 	}
 	@SubscribeEvent
 	public static void gatherData(GatherDataEvent.Client event) {
+		event.addProvider(RDTBlockTagsProvider::new);
+		event.addProvider(RDTItemTagsProvider::new);
 
-		event.createProvider(RDTBlockTagsProvider::new);
-		event.createProvider(RDTItemTagsProvider::new);
-
-		event.createProvider(RDTLanguageProvider::new);
-		event.createProvider(RDTModelProvider::new);
+		event.addProvider(RDTLanguageProvider::new);
+		event.addProvider(RDTModelProvider::new);
 	}
 }
