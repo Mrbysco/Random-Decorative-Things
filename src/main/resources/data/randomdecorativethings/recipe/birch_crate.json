@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": "minecraft:birch_planks",
+    "S": "minecraft:birch_slab"
+  },
+  "pattern": [
+    "BSB",
+    "S S",
+    "BSB"
+  ],
+  "result": {
+    "count": 1,
+    "id": "randomdecorativethings:birch_crate"
+  }
+}

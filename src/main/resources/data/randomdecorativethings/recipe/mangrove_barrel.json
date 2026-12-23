@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": "minecraft:mangrove_planks",
+    "S": "minecraft:mangrove_slab"
+  },
+  "pattern": [
+    "BSB",
+    "B B",
+    "BSB"
+  ],
+  "result": {
+    "count": 1,
+    "id": "randomdecorativethings:mangrove_barrel"
+  }
+}

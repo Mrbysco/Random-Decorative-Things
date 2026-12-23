@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": "minecraft:dark_oak_planks",
+    "S": "minecraft:dark_oak_slab"
+  },
+  "pattern": [
+    "BSB",
+    "B B",
+    "BSB"
+  ],
+  "result": {
+    "count": 1,
+    "id": "randomdecorativethings:dark_oak_barrel"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": "minecraft:jungle_planks",
+    "S": "minecraft:jungle_slab"
+  },
+  "pattern": [
+    "BSB",
+    "B B",
+    "BSB"
+  ],
+  "result": {
+    "count": 1,
+    "id": "randomdecorativethings:jungle_barrel"
+  }
+}

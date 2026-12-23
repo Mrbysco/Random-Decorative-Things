@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": "minecraft:light_blue_terracotta",
+    "M": "minecraft:gray_terracotta",
+    "R": "minecraft:red_terracotta",
+    "W": "minecraft:white_terracotta"
+  },
+  "pattern": [
+    "RR ",
+    "WBW",
+    "WWM"
+  ],
+  "result": {
+    "count": 1,
+    "id": "randomdecorativethings:red_plumber"
+  }
+}

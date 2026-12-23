@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "G": "minecraft:light_gray_wool",
+    "R": "minecraft:red_wool",
+    "Y": "minecraft:yellow_wool"
+  },
+  "pattern": [
+    "RRR",
+    "GGG",
+    "GYG"
+  ],
+  "result": {
+    "count": 1,
+    "id": "randomdecorativethings:toy_castle"
+  }
+}

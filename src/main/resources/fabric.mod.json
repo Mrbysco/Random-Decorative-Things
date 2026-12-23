@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "id": "randomdecorativethings",
+  "version": "${version}",
+  "name": "Random Decorative Things",
+  "description": "Some random decorative blocks (maybe items)",
+  "authors": [
+    "Mrbysco"
+  ],
+  "contact": {
+    "homepage": "https://www.curseforge.com/minecraft/mc-mods/random-decorative-things",
+    "sources": "https://github.com/Mrbysco/Random-Decorative-Things",
+    "issues": "https://github.com/Mrbysco/Random-Decorative-Things/issues"
+  },
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.mrbysco.rdt.RandomDecorativeThings"
+    ],
+    "client": [
+      "com.mrbysco.rdt.client.ClientHandler"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}

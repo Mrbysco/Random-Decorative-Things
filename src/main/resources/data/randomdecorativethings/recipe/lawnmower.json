@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": "minecraft:black_wool",
+    "G": "minecraft:gray_terracotta",
+    "R": "minecraft:red_terracotta",
+    "W": "minecraft:white_terracotta"
+  },
+  "pattern": [
+    "  B",
+    "RGR",
+    "WRW"
+  ],
+  "result": {
+    "count": 1,
+    "id": "randomdecorativethings:lawnmower"
+  }
+}
