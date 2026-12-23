@@ -1,33 +1,20 @@
 package com.mrbysco.rdt.datagen.server;
 
 import com.mrbysco.rdt.init.RandomRegistry;
-import net.minecraft.core.HolderLookup;
-import net.minecraft.core.HolderLookup.Provider;
-import net.minecraft.data.PackOutput;
 import net.minecraft.data.loot.BlockLootSubProvider;
-import net.minecraft.data.loot.LootTableProvider;
 import net.minecraft.world.flag.FeatureFlags;
 import net.minecraft.world.item.Items;
 import net.minecraft.world.level.block.Block;
-import net.minecraft.world.level.storage.loot.parameters.LootContextParamSets;
-import net.minecraft.world.level.storage.loot.providers.number.ConstantValue;
+import net.minecraft.world.level.storage.loot.providers.number.ints.ContextIntProviders;
 
-import java.util.List;
 import java.util.Set;
-import java.util.concurrent.CompletableFuture;
 
-public class RDTLootProvider extends LootTableProvider {
+public class RDTLootProvider {
 
-	public RDTLootProvider(PackOutput packOutput, CompletableFuture<Provider> lookupProvider) {
-		super(packOutput, Set.of(), List.of(
-				new SubProviderEntry(RandomBlocks::new, LootContextParamSets.BLOCK)
-		), lookupProvider);
-	}
+	public static class RandomBlocks extends BlockLootSubProvider {
 
-	private static class RandomBlocks extends BlockLootSubProvider {
-
-		protected RandomBlocks(HolderLookup.Provider provider) {
-			super(Set.of(), FeatureFlags.REGISTRY.allFlags(), provider);
+		public RandomBlocks(Context context) {
+			super(Set.of(), FeatureFlags.REGISTRY.allFlags(), context);
 		}
 
 		@Override
@@ -50,14 +37,14 @@ public class RDTLootProvider extends LootTableProvider {
 			dropSelf(RandomRegistry.DARK_OAK_BARREL.get());
 			dropSelf(RandomRegistry.MANGROVE_BARREL.get());
 			dropSelf(RandomRegistry.CHERRY_BARREL.get());
-			add(RandomRegistry.OAK_BOOKSHELF.get(), (bookshelf) -> createSingleItemTableWithSilkTouch(bookshelf, Items.BOOK, ConstantValue.exactly(3)));
-			add(RandomRegistry.SPRUCE_BOOKSHELF.get(), (bookshelf) -> createSingleItemTableWithSilkTouch(bookshelf, Items.BOOK, ConstantValue.exactly(3)));
-			add(RandomRegistry.BIRCH_BOOKSHELF.get(), (bookshelf) -> createSingleItemTableWithSilkTouch(bookshelf, Items.BOOK, ConstantValue.exactly(3)));
-			add(RandomRegistry.JUNGLE_BOOKSHELF.get(), (bookshelf) -> createSingleItemTableWithSilkTouch(bookshelf, Items.BOOK, ConstantValue.exactly(3)));
-			add(RandomRegistry.ACACIA_BOOKSHELF.get(), (bookshelf) -> createSingleItemTableWithSilkTouch(bookshelf, Items.BOOK, ConstantValue.exactly(3)));
-			add(RandomRegistry.DARK_OAK_BOOKSHELF.get(), (bookshelf) -> createSingleItemTableWithSilkTouch(bookshelf, Items.BOOK, ConstantValue.exactly(3)));
-			add(RandomRegistry.MANGROVE_BOOKSHELF.get(), (bookshelf) -> createSingleItemTableWithSilkTouch(bookshelf, Items.BOOK, ConstantValue.exactly(3)));
-			add(RandomRegistry.CHERRY_BOOKSHELF.get(), (bookshelf) -> createSingleItemTableWithSilkTouch(bookshelf, Items.BOOK, ConstantValue.exactly(3)));
+			add(RandomRegistry.OAK_BOOKSHELF.get(), (bookshelf) -> createSingleItemTableWithSilkTouch(bookshelf, Items.BOOK, ContextIntProviders.exactly(3)));
+			add(RandomRegistry.SPRUCE_BOOKSHELF.get(), (bookshelf) -> createSingleItemTableWithSilkTouch(bookshelf, Items.BOOK, ContextIntProviders.exactly(3)));
+			add(RandomRegistry.BIRCH_BOOKSHELF.get(), (bookshelf) -> createSingleItemTableWithSilkTouch(bookshelf, Items.BOOK, ContextIntProviders.exactly(3)));
+			add(RandomRegistry.JUNGLE_BOOKSHELF.get(), (bookshelf) -> createSingleItemTableWithSilkTouch(bookshelf, Items.BOOK, ContextIntProviders.exactly(3)));
+			add(RandomRegistry.ACACIA_BOOKSHELF.get(), (bookshelf) -> createSingleItemTableWithSilkTouch(bookshelf, Items.BOOK, ContextIntProviders.exactly(3)));
+			add(RandomRegistry.DARK_OAK_BOOKSHELF.get(), (bookshelf) -> createSingleItemTableWithSilkTouch(bookshelf, Items.BOOK, ContextIntProviders.exactly(3)));
+			add(RandomRegistry.MANGROVE_BOOKSHELF.get(), (bookshelf) -> createSingleItemTableWithSilkTouch(bookshelf, Items.BOOK, ContextIntProviders.exactly(3)));
+			add(RandomRegistry.CHERRY_BOOKSHELF.get(), (bookshelf) -> createSingleItemTableWithSilkTouch(bookshelf, Items.BOOK, ContextIntProviders.exactly(3)));
 			dropSelf(RandomRegistry.STRAWBERRY_CAKE.get());
 			dropSelf(RandomRegistry.RED_PLUMBER.get());
 			dropSelf(RandomRegistry.GREEN_PLUMBER.get());

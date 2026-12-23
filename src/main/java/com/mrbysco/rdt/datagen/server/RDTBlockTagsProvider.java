@@ -18,15 +18,15 @@ public class RDTBlockTagsProvider extends BlockTagsProvider {
 
 	@Override
 	protected void addTags(Provider provider) {
-		this.tag(Tags.Blocks.BOOKSHELVES).add(
-				RandomRegistry.OAK_BOOKSHELF.value(),
-				RandomRegistry.SPRUCE_BOOKSHELF.value(),
-				RandomRegistry.BIRCH_BOOKSHELF.value(),
-				RandomRegistry.JUNGLE_BOOKSHELF.value(),
-				RandomRegistry.ACACIA_BOOKSHELF.value(),
-				RandomRegistry.DARK_OAK_BOOKSHELF.value(),
-				RandomRegistry.MANGROVE_BOOKSHELF.value(),
-				RandomRegistry.CHERRY_BOOKSHELF.value()
+		this.tag(Tags.BlockItems.BOOKSHELVES.block()).add(
+				RandomRegistry.OAK_BOOKSHELF.key(),
+				RandomRegistry.SPRUCE_BOOKSHELF.key(),
+				RandomRegistry.BIRCH_BOOKSHELF.key(),
+				RandomRegistry.JUNGLE_BOOKSHELF.key(),
+				RandomRegistry.ACACIA_BOOKSHELF.key(),
+				RandomRegistry.DARK_OAK_BOOKSHELF.key(),
+				RandomRegistry.MANGROVE_BOOKSHELF.key(),
+				RandomRegistry.CHERRY_BOOKSHELF.key()
 		);
 	}
 }

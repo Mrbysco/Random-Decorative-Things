@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "randomdecorativethings:toy_castle"
+        "recipes": "randomdecorativethings:toy_castle"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

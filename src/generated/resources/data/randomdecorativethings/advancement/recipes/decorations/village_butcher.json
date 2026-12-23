@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "randomdecorativethings:village_butcher"
+        "recipes": "randomdecorativethings:village_butcher"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

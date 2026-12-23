@@ -23,7 +23,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "randomdecorativethings:jungle_bookshelf"
+        "recipes": "randomdecorativethings:jungle_bookshelf"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

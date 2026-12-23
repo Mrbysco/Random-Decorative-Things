@@ -1,20 +1,23 @@
 package com.mrbysco.rdt.datagen.server;
 
 import com.mrbysco.rdt.init.RandomRegistry;
+import net.minecraft.advancements.Advancement;
 import net.minecraft.core.HolderLookup;
 import net.minecraft.data.PackOutput;
 import net.minecraft.data.recipes.RecipeCategory;
 import net.minecraft.data.recipes.RecipeOutput;
 import net.minecraft.data.recipes.RecipeProvider;
+import net.minecraft.data.worldgen.BootstrapContext;
 import net.minecraft.world.item.Items;
+import net.minecraft.world.item.crafting.Recipe;
 import net.minecraft.world.level.ItemLike;
 import net.minecraft.world.level.block.Blocks;
 
 import java.util.concurrent.CompletableFuture;
 
 public class RDTRecipeProvider extends RecipeProvider {
-	public RDTRecipeProvider(HolderLookup.Provider provider, RecipeOutput recipeOutput) {
-		super(provider, recipeOutput);
+	public RDTRecipeProvider(BootstrapContext<Recipe<?>> recipeOutput, BootstrapContext<Advancement> advancementOutput) {
+		super(recipeOutput, advancementOutput);
 	}
 
 	@Override
@@ -54,52 +57,52 @@ public class RDTRecipeProvider extends RecipeProvider {
 				.pattern("GG ")
 				.pattern("WBW")
 				.pattern("WWM")
-				.define('G', Blocks.GREEN_TERRACOTTA)
-				.define('W', Blocks.WHITE_TERRACOTTA)
-				.define('B', Blocks.LIGHT_BLUE_TERRACOTTA)
-				.define('M', Blocks.GRAY_TERRACOTTA)
-				.unlockedBy("has_green_terracotta", has(Blocks.GREEN_TERRACOTTA))
+				.define('G', Blocks.DYED_TERRACOTTA.green())
+				.define('W', Blocks.DYED_TERRACOTTA.white())
+				.define('B', Blocks.DYED_TERRACOTTA.lightBlue())
+				.define('M', Blocks.DYED_TERRACOTTA.gray())
+				.unlockedBy("has_green_terracotta", has(Blocks.DYED_TERRACOTTA.green()))
 				.save(output);
 		shaped(RecipeCategory.DECORATIONS, RandomRegistry.RED_PLUMBER.get())
 				.pattern("RR ")
 				.pattern("WBW")
 				.pattern("WWM")
-				.define('R', Blocks.RED_TERRACOTTA)
-				.define('W', Blocks.WHITE_TERRACOTTA)
-				.define('B', Blocks.LIGHT_BLUE_TERRACOTTA)
-				.define('M', Blocks.GRAY_TERRACOTTA)
-				.unlockedBy("has_red_terracotta", has(Blocks.RED_TERRACOTTA))
+				.define('R', Blocks.DYED_TERRACOTTA.red())
+				.define('W', Blocks.DYED_TERRACOTTA.white())
+				.define('B', Blocks.DYED_TERRACOTTA.lightBlue())
+				.define('M', Blocks.DYED_TERRACOTTA.gray())
+				.unlockedBy("has_red_terracotta", has(Blocks.DYED_TERRACOTTA.red()))
 				.save(output);
 
 		shaped(RecipeCategory.DECORATIONS, RandomRegistry.LAWNMOWER.get())
 				.pattern("  B")
 				.pattern("RGR")
 				.pattern("WRW")
-				.define('B', Blocks.BLACK_WOOL)
-				.define('R', Blocks.RED_TERRACOTTA)
-				.define('G', Blocks.GRAY_TERRACOTTA)
-				.define('W', Blocks.WHITE_TERRACOTTA)
-				.unlockedBy("has_black_wool", has(Blocks.BLACK_WOOL))
+				.define('B', Blocks.WOOL.black())
+				.define('R', Blocks.DYED_TERRACOTTA.red())
+				.define('G', Blocks.DYED_TERRACOTTA.gray())
+				.define('W', Blocks.DYED_TERRACOTTA.white())
+				.unlockedBy("has_black_wool", has(Blocks.WOOL.black()))
 				.save(output);
 
 		shaped(RecipeCategory.DECORATIONS, RandomRegistry.STRAWBERRY_CAKE.get())
 				.pattern(" R ")
 				.pattern("WWW")
 				.pattern("OOO")
-				.define('R', Blocks.RED_TERRACOTTA)
-				.define('W', Blocks.WHITE_TERRACOTTA)
-				.define('O', Blocks.ORANGE_TERRACOTTA)
-				.unlockedBy("has_red_terracotta", has(Blocks.RED_TERRACOTTA))
+				.define('R', Blocks.DYED_TERRACOTTA.red())
+				.define('W', Blocks.DYED_TERRACOTTA.white())
+				.define('O', Blocks.DYED_TERRACOTTA.orange())
+				.unlockedBy("has_red_terracotta", has(Blocks.DYED_TERRACOTTA.red()))
 				.save(output);
 
 		shaped(RecipeCategory.DECORATIONS, RandomRegistry.TOY_CASTLE.get())
 				.pattern("RRR")
 				.pattern("GGG")
 				.pattern("GYG")
-				.define('R', Blocks.RED_WOOL)
-				.define('G', Blocks.LIGHT_GRAY_WOOL)
-				.define('Y', Blocks.YELLOW_WOOL)
-				.unlockedBy("has_red_wool", has(Blocks.RED_WOOL))
+				.define('R', Blocks.WOOL.red())
+				.define('G', Blocks.WOOL.lightGray())
+				.define('Y', Blocks.WOOL.yellow())
+				.unlockedBy("has_red_wool", has(Blocks.WOOL.red()))
 				.save(output);
 
 		shaped(RecipeCategory.DECORATIONS, RandomRegistry.VILLAGE_BLACKSMITH.get())
@@ -164,21 +167,5 @@ public class RDTRecipeProvider extends RecipeProvider {
 				.unlockedBy("has_book", has(Items.BOOK))
 				.unlockedBy("has_planks", has(planks))
 				.save(output);
-	}
-
-	public static class Runner extends RecipeProvider.Runner {
-		public Runner(PackOutput output, CompletableFuture<HolderLookup.Provider> completableFuture) {
-			super(output, completableFuture);
-		}
-
-		@Override
-		protected RecipeProvider createRecipeProvider(HolderLookup.Provider provider, RecipeOutput recipeOutput) {
-			return new RDTRecipeProvider(provider, recipeOutput);
-		}
-
-		@Override
-		public String getName() {
-			return "Random Decorative Things Recipes";
-		}
 	}
 }

@@ -33,7 +33,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "randomdecorativethings:jungle_barrel"
+        "recipes": "randomdecorativethings:jungle_barrel"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

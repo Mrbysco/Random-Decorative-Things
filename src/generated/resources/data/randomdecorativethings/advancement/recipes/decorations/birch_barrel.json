@@ -33,7 +33,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "randomdecorativethings:birch_barrel"
+        "recipes": "randomdecorativethings:birch_barrel"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

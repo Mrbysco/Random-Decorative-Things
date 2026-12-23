@@ -33,7 +33,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "randomdecorativethings:acacia_barrel"
+        "recipes": "randomdecorativethings:acacia_barrel"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

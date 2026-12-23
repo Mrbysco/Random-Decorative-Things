@@ -23,7 +23,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "randomdecorativethings:acacia_bookshelf"
+        "recipes": "randomdecorativethings:acacia_bookshelf"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

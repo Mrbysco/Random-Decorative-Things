@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "randomdecorativethings:oak_bookshelf"
+        "recipes": "randomdecorativethings:oak_bookshelf"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

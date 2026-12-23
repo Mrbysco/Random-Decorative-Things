@@ -23,7 +23,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "randomdecorativethings:spruce_bookshelf"
+        "recipes": "randomdecorativethings:spruce_bookshelf"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

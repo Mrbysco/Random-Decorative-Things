@@ -23,7 +23,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "randomdecorativethings:cherry_crate"
+        "recipes": "randomdecorativethings:cherry_crate"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

@@ -23,7 +23,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "randomdecorativethings:acacia_crate"
+        "recipes": "randomdecorativethings:acacia_crate"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

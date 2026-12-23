@@ -33,7 +33,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "randomdecorativethings:dark_oak_barrel"
+        "recipes": "randomdecorativethings:dark_oak_barrel"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

@@ -23,7 +23,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "randomdecorativethings:mangrove_crate"
+        "recipes": "randomdecorativethings:mangrove_crate"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

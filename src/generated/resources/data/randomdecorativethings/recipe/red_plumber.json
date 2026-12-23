@@ -1,6 +1,5 @@
 {
   "type": "minecraft:crafting_shaped",
-  "category": "misc",
   "key": {
     "B": "minecraft:light_blue_terracotta",
     "M": "minecraft:gray_terracotta",

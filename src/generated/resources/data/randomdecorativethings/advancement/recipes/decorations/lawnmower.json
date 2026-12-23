@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "randomdecorativethings:lawnmower"
+        "recipes": "randomdecorativethings:lawnmower"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

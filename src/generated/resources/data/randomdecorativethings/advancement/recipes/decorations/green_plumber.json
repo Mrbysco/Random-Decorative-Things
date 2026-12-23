@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "randomdecorativethings:green_plumber"
+        "recipes": "randomdecorativethings:green_plumber"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

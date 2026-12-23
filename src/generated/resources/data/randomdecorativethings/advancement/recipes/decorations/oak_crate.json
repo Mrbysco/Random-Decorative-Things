@@ -23,7 +23,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "randomdecorativethings:oak_crate"
+        "recipes": "randomdecorativethings:oak_crate"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

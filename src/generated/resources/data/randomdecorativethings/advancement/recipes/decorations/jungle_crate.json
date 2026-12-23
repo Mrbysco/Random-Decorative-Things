@@ -23,7 +23,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "randomdecorativethings:jungle_crate"
+        "recipes": "randomdecorativethings:jungle_crate"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

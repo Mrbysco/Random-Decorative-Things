@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "randomdecorativethings:village_hut_2"
+        "recipes": "randomdecorativethings:village_hut_2"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

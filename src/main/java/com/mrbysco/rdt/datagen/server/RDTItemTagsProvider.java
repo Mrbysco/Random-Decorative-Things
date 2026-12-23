@@ -4,6 +4,7 @@ import com.mrbysco.rdt.Reference;
 import com.mrbysco.rdt.init.RandomRegistry;
 import net.minecraft.core.HolderLookup.Provider;
 import net.minecraft.data.PackOutput;
+import net.neoforged.neoforge.common.Tags;
 import net.neoforged.neoforge.common.Tags.Items;
 import net.neoforged.neoforge.common.data.ItemTagsProvider;
 
@@ -17,14 +18,15 @@ public class RDTItemTagsProvider extends ItemTagsProvider {
 
 	@Override
 	protected void addTags(Provider provider) {
-		this.tag(Items.BOOKSHELVES).add(
-				RandomRegistry.OAK_BOOKSHELF.asItem(),
-				RandomRegistry.ACACIA_BOOKSHELF.asItem(),
-				RandomRegistry.BIRCH_BOOKSHELF.asItem(),
-				RandomRegistry.DARK_OAK_BOOKSHELF.asItem(),
-				RandomRegistry.JUNGLE_BOOKSHELF.asItem(),
-				RandomRegistry.SPRUCE_BOOKSHELF.asItem(),
-				RandomRegistry.MANGROVE_BOOKSHELF.asItem()
+		this.tag(Tags.BlockItems.BOOKSHELVES.item()).add(
+				RandomRegistry.OAK_BOOKSHELF_ITEM.key(),
+				RandomRegistry.SPRUCE_BOOKSHELF_ITEM.key(),
+				RandomRegistry.BIRCH_BOOKSHELF_ITEM.key(),
+				RandomRegistry.JUNGLE_BOOKSHELF_ITEM.key(),
+				RandomRegistry.ACACIA_BOOKSHELF_ITEM.key(),
+				RandomRegistry.DARK_OAK_BOOKSHELF_ITEM.key(),
+				RandomRegistry.MANGROVE_BOOKSHELF_ITEM.key(),
+				RandomRegistry.CHERRY_BOOKSHELF_ITEM.key()
 		);
 	}
 }
