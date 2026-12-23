@@ -1,1 +1,1 @@
-* Fix broken recipes
+* Update to 26.1.2
