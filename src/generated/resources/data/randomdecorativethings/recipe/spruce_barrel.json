@@ -2,20 +2,16 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "key": {
-    "B": {
-      "item": "minecraft:spruce_planks"
-    },
-    "S": {
-      "item": "minecraft:spruce_slab"
-    }
+    "B": "minecraft:spruce_planks",
+    "S": "minecraft:spruce_slab",
+    "X": "minecraft:stick"
   },
   "pattern": [
     "BSB",
-    "B B",
+    "BXB",
     "BSB"
   ],
   "result": {
-    "count": 1,
     "id": "randomdecorativethings:spruce_barrel"
   }
 }

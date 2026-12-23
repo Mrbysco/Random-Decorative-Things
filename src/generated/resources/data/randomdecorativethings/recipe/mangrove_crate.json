@@ -2,12 +2,8 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "key": {
-    "B": {
-      "item": "minecraft:mangrove_planks"
-    },
-    "S": {
-      "item": "minecraft:mangrove_slab"
-    }
+    "B": "minecraft:mangrove_planks",
+    "S": "minecraft:mangrove_slab"
   },
   "pattern": [
     "BSB",
@@ -15,7 +11,6 @@
     "BSB"
   ],
   "result": {
-    "count": 1,
     "id": "randomdecorativethings:mangrove_crate"
   }
 }

@@ -2,6 +2,6 @@
   "parent": "randomdecorativethings:block/oak_bookshelf",
   "textures": {
     "particle": "minecraft:block/acacia_planks",
-    "planks": "minecraft:block/acacia_planks"
+    "texture": "minecraft:block/acacia_planks"
   }
 }

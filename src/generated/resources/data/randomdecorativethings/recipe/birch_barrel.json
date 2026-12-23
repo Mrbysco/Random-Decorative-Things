@@ -2,20 +2,16 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "key": {
-    "B": {
-      "item": "minecraft:birch_planks"
-    },
-    "S": {
-      "item": "minecraft:birch_slab"
-    }
+    "B": "minecraft:birch_planks",
+    "S": "minecraft:birch_slab",
+    "X": "minecraft:stick"
   },
   "pattern": [
     "BSB",
-    "B B",
+    "BXB",
     "BSB"
   ],
   "result": {
-    "count": 1,
     "id": "randomdecorativethings:birch_barrel"
   }
 }

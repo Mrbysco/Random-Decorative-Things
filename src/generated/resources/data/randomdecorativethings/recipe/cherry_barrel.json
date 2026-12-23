@@ -2,20 +2,16 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "key": {
-    "B": {
-      "item": "minecraft:cherry_planks"
-    },
-    "S": {
-      "item": "minecraft:cherry_slab"
-    }
+    "B": "minecraft:cherry_planks",
+    "S": "minecraft:cherry_slab",
+    "X": "minecraft:stick"
   },
   "pattern": [
     "BSB",
-    "B B",
+    "BXB",
     "BSB"
   ],
   "result": {
-    "count": 1,
     "id": "randomdecorativethings:cherry_barrel"
   }
 }

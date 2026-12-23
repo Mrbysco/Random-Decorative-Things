@@ -2,12 +2,8 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "key": {
-    "B": {
-      "item": "minecraft:oak_planks"
-    },
-    "S": {
-      "item": "minecraft:oak_slab"
-    }
+    "B": "minecraft:oak_planks",
+    "S": "minecraft:oak_slab"
   },
   "pattern": [
     "BSB",
@@ -15,7 +11,6 @@
     "BSB"
   ],
   "result": {
-    "count": 1,
     "id": "randomdecorativethings:oak_crate"
   }
 }

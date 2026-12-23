@@ -2,15 +2,9 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "key": {
-    "O": {
-      "item": "minecraft:orange_terracotta"
-    },
-    "R": {
-      "item": "minecraft:red_terracotta"
-    },
-    "W": {
-      "item": "minecraft:white_terracotta"
-    }
+    "O": "minecraft:orange_terracotta",
+    "R": "minecraft:red_terracotta",
+    "W": "minecraft:white_terracotta"
   },
   "pattern": [
     " R ",
@@ -18,7 +12,6 @@
     "OOO"
   ],
   "result": {
-    "count": 1,
     "id": "randomdecorativethings:strawberry_cake"
   }
 }

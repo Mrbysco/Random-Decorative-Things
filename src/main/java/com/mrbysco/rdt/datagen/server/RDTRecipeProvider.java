@@ -1,13 +1,11 @@
 package com.mrbysco.rdt.datagen.server;
 
 import com.mrbysco.rdt.init.RandomRegistry;
-import net.minecraft.core.HolderLookup.Provider;
+import net.minecraft.core.HolderLookup;
 import net.minecraft.data.PackOutput;
 import net.minecraft.data.recipes.RecipeCategory;
 import net.minecraft.data.recipes.RecipeOutput;
 import net.minecraft.data.recipes.RecipeProvider;
-import net.minecraft.data.recipes.ShapedRecipeBuilder;
-import net.minecraft.data.recipes.ShapelessRecipeBuilder;
 import net.minecraft.world.item.Items;
 import net.minecraft.world.level.ItemLike;
 import net.minecraft.world.level.block.Blocks;
@@ -15,12 +13,12 @@ import net.minecraft.world.level.block.Blocks;
 import java.util.concurrent.CompletableFuture;
 
 public class RDTRecipeProvider extends RecipeProvider {
-	public RDTRecipeProvider(PackOutput output, CompletableFuture<Provider> registries) {
-		super(output, registries);
+	public RDTRecipeProvider(HolderLookup.Provider provider, RecipeOutput recipeOutput) {
+		super(provider, recipeOutput);
 	}
 
 	@Override
-	protected void buildRecipes(RecipeOutput output, Provider provider) {
+	protected void buildRecipes() {
 		createBarrel(output, RandomRegistry.ACACIA_BARREL.get(), Blocks.ACACIA_PLANKS, Blocks.ACACIA_SLAB);
 		createBarrel(output, RandomRegistry.BIRCH_BARREL.get(), Blocks.BIRCH_PLANKS, Blocks.BIRCH_SLAB);
 		createBarrel(output, RandomRegistry.DARK_OAK_BARREL.get(), Blocks.DARK_OAK_PLANKS, Blocks.DARK_OAK_SLAB);
@@ -39,7 +37,7 @@ public class RDTRecipeProvider extends RecipeProvider {
 		createCrate(output, RandomRegistry.MANGROVE_CRATE.get(), Blocks.MANGROVE_PLANKS, Blocks.MANGROVE_SLAB);
 		createCrate(output, RandomRegistry.CHERRY_CRATE.get(), Blocks.CHERRY_PLANKS, Blocks.CHERRY_SLAB);
 
-		ShapedRecipeBuilder.shaped(RecipeCategory.DECORATIONS, RandomRegistry.OAK_BOOKSHELF.get())
+		shaped(RecipeCategory.DECORATIONS, RandomRegistry.OAK_BOOKSHELF.get())
 				.pattern("B")
 				.define('B', Blocks.BOOKSHELF)
 				.unlockedBy("has_bookshelf", has(Blocks.BOOKSHELF))
@@ -52,7 +50,7 @@ public class RDTRecipeProvider extends RecipeProvider {
 		createBookshelf(output, RandomRegistry.MANGROVE_BOOKSHELF.get(), Blocks.MANGROVE_PLANKS);
 
 
-		ShapedRecipeBuilder.shaped(RecipeCategory.DECORATIONS, RandomRegistry.GREEN_PLUMBER.get())
+		shaped(RecipeCategory.DECORATIONS, RandomRegistry.GREEN_PLUMBER.get())
 				.pattern("GG ")
 				.pattern("WBW")
 				.pattern("WWM")
@@ -62,7 +60,7 @@ public class RDTRecipeProvider extends RecipeProvider {
 				.define('M', Blocks.GRAY_TERRACOTTA)
 				.unlockedBy("has_green_terracotta", has(Blocks.GREEN_TERRACOTTA))
 				.save(output);
-		ShapedRecipeBuilder.shaped(RecipeCategory.DECORATIONS, RandomRegistry.RED_PLUMBER.get())
+		shaped(RecipeCategory.DECORATIONS, RandomRegistry.RED_PLUMBER.get())
 				.pattern("RR ")
 				.pattern("WBW")
 				.pattern("WWM")
@@ -73,7 +71,7 @@ public class RDTRecipeProvider extends RecipeProvider {
 				.unlockedBy("has_red_terracotta", has(Blocks.RED_TERRACOTTA))
 				.save(output);
 
-		ShapedRecipeBuilder.shaped(RecipeCategory.DECORATIONS, RandomRegistry.LAWNMOWER.get())
+		shaped(RecipeCategory.DECORATIONS, RandomRegistry.LAWNMOWER.get())
 				.pattern("  B")
 				.pattern("RGR")
 				.pattern("WRW")
@@ -84,7 +82,7 @@ public class RDTRecipeProvider extends RecipeProvider {
 				.unlockedBy("has_black_wool", has(Blocks.BLACK_WOOL))
 				.save(output);
 
-		ShapedRecipeBuilder.shaped(RecipeCategory.DECORATIONS, RandomRegistry.STRAWBERRY_CAKE.get())
+		shaped(RecipeCategory.DECORATIONS, RandomRegistry.STRAWBERRY_CAKE.get())
 				.pattern(" R ")
 				.pattern("WWW")
 				.pattern("OOO")
@@ -94,7 +92,7 @@ public class RDTRecipeProvider extends RecipeProvider {
 				.unlockedBy("has_red_terracotta", has(Blocks.RED_TERRACOTTA))
 				.save(output);
 
-		ShapedRecipeBuilder.shaped(RecipeCategory.DECORATIONS, RandomRegistry.TOY_CASTLE.get())
+		shaped(RecipeCategory.DECORATIONS, RandomRegistry.TOY_CASTLE.get())
 				.pattern("RRR")
 				.pattern("GGG")
 				.pattern("GYG")
@@ -104,7 +102,7 @@ public class RDTRecipeProvider extends RecipeProvider {
 				.unlockedBy("has_red_wool", has(Blocks.RED_WOOL))
 				.save(output);
 
-		ShapedRecipeBuilder.shaped(RecipeCategory.DECORATIONS, RandomRegistry.VILLAGE_BLACKSMITH.get())
+		shaped(RecipeCategory.DECORATIONS, RandomRegistry.VILLAGE_BLACKSMITH.get())
 				.pattern("SSS")
 				.pattern("SSP")
 				.pattern("SSS")
@@ -112,7 +110,7 @@ public class RDTRecipeProvider extends RecipeProvider {
 				.define('P', Blocks.OAK_PLANKS)
 				.unlockedBy("has_stone", has(Blocks.STONE))
 				.save(output);
-		ShapedRecipeBuilder.shaped(RecipeCategory.DECORATIONS, RandomRegistry.VILLAGE_BUTCHER.get())
+		shaped(RecipeCategory.DECORATIONS, RandomRegistry.VILLAGE_BUTCHER.get())
 				.pattern("PPP")
 				.pattern("PPP")
 				.pattern("SSS")
@@ -120,7 +118,7 @@ public class RDTRecipeProvider extends RecipeProvider {
 				.define('S', Blocks.STONE)
 				.unlockedBy("has_oak_planks", has(Blocks.OAK_PLANKS))
 				.save(output);
-		ShapedRecipeBuilder.shaped(RecipeCategory.DECORATIONS, RandomRegistry.VILLAGE_HUT_2.get())
+		shaped(RecipeCategory.DECORATIONS, RandomRegistry.VILLAGE_HUT_2.get())
 				.pattern("PPP")
 				.pattern("SPS")
 				.pattern("SSS")
@@ -131,19 +129,21 @@ public class RDTRecipeProvider extends RecipeProvider {
 	}
 
 	private void createBarrel(RecipeOutput output, ItemLike result, ItemLike planks, ItemLike slab) {
-		ShapedRecipeBuilder.shaped(RecipeCategory.DECORATIONS, result)
+		shaped(RecipeCategory.DECORATIONS, result)
 				.pattern("BSB")
-				.pattern("B B")
+				.pattern("BXB")
 				.pattern("BSB")
 				.define('B', planks)
 				.define('S', slab)
+				.define('X', Items.STICK)
 				.unlockedBy("has_planks", has(planks))
 				.unlockedBy("has_slab", has(slab))
+				.unlockedBy("has_stick", has(Items.STICK))
 				.save(output);
 	}
 
 	private void createCrate(RecipeOutput output, ItemLike result, ItemLike planks, ItemLike slab) {
-		ShapedRecipeBuilder.shaped(RecipeCategory.DECORATIONS, result)
+		shaped(RecipeCategory.DECORATIONS, result)
 				.pattern("BSB")
 				.pattern("S S")
 				.pattern("BSB")
@@ -155,7 +155,7 @@ public class RDTRecipeProvider extends RecipeProvider {
 	}
 
 	private void createBookshelf(RecipeOutput output, ItemLike result, ItemLike planks) {
-		ShapedRecipeBuilder.shaped(RecipeCategory.DECORATIONS, result)
+		shaped(RecipeCategory.DECORATIONS, result)
 				.pattern("WWW")
 				.pattern("BBB")
 				.pattern("WWW")
@@ -164,5 +164,21 @@ public class RDTRecipeProvider extends RecipeProvider {
 				.unlockedBy("has_book", has(Items.BOOK))
 				.unlockedBy("has_planks", has(planks))
 				.save(output);
+	}
+
+	public static class Runner extends RecipeProvider.Runner {
+		public Runner(PackOutput output, CompletableFuture<HolderLookup.Provider> completableFuture) {
+			super(output, completableFuture);
+		}
+
+		@Override
+		protected RecipeProvider createRecipeProvider(HolderLookup.Provider provider, RecipeOutput recipeOutput) {
+			return new RDTRecipeProvider(provider, recipeOutput);
+		}
+
+		@Override
+		public String getName() {
+			return "Random Decorative Things Recipes";
+		}
 	}
 }

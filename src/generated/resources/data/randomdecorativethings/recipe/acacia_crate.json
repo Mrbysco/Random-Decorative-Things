@@ -2,12 +2,8 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "key": {
-    "B": {
-      "item": "minecraft:acacia_planks"
-    },
-    "S": {
-      "item": "minecraft:acacia_slab"
-    }
+    "B": "minecraft:acacia_planks",
+    "S": "minecraft:acacia_slab"
   },
   "pattern": [
     "BSB",
@@ -15,7 +11,6 @@
     "BSB"
   ],
   "result": {
-    "count": 1,
     "id": "randomdecorativethings:acacia_crate"
   }
 }

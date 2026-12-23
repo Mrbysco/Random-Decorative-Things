@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "randomdecorativethings:block/red_plumber",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "randomdecorativethings:block/red_plumber"
+    },
+    "facing=south": {
+      "model": "randomdecorativethings:block/red_plumber",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "randomdecorativethings:block/red_plumber",
+      "y": 270
+    }
+  }
+}

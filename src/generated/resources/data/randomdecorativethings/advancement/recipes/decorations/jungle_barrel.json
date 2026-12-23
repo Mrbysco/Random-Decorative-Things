@@ -21,6 +21,16 @@
       },
       "trigger": "minecraft:inventory_changed"
     },
+    "has_stick": {
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:stick"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
     "has_the_recipe": {
       "conditions": {
         "recipe": "randomdecorativethings:jungle_barrel"
@@ -32,7 +42,8 @@
     [
       "has_the_recipe",
       "has_planks",
-      "has_slab"
+      "has_slab",
+      "has_stick"
     ]
   ],
   "rewards": {

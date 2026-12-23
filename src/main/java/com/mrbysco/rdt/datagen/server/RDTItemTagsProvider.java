@@ -4,19 +4,15 @@ import com.mrbysco.rdt.Reference;
 import com.mrbysco.rdt.init.RandomRegistry;
 import net.minecraft.core.HolderLookup.Provider;
 import net.minecraft.data.PackOutput;
-import net.minecraft.data.tags.ItemTagsProvider;
-import net.minecraft.data.tags.TagsProvider;
-import net.minecraft.world.level.block.Block;
 import net.neoforged.neoforge.common.Tags.Items;
-import net.neoforged.neoforge.common.data.ExistingFileHelper;
+import net.neoforged.neoforge.common.data.ItemTagsProvider;
 
 import java.util.concurrent.CompletableFuture;
 
 public class RDTItemTagsProvider extends ItemTagsProvider {
 
-	public RDTItemTagsProvider(PackOutput output, CompletableFuture<Provider> lookupProvider,
-	                           TagsProvider<Block> blockTagProvider, ExistingFileHelper fileHelper) {
-		super(output, lookupProvider, blockTagProvider.contentsGetter(), Reference.MOD_ID, fileHelper);
+	public RDTItemTagsProvider(PackOutput output, CompletableFuture<Provider> lookupProvider) {
+		super(output, lookupProvider, Reference.MOD_ID);
 	}
 
 	@Override
